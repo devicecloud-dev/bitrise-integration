@@ -346,7 +346,7 @@ inputs:
   - report: ""
     opts:
       title: "Report Format"
-      summary: "Generate and download test reports in the specified format (allure, junit, html, or html-detailed)"
+      summary: "Generate and download test reports in the specified format (junit or html). html-detailed and allure were removed on 7 December 2026 and are still accepted, so runs never fail: html-detailed gives the html report and allure gives none."
       is_expand: true
       is_required: false
 
@@ -359,8 +359,8 @@ inputs:
 
   - allure_path: ""
     opts:
-      title: "Allure Report Path"
-      summary: "Custom file path for downloaded Allure report (requires report=allure, default: ./report.html)"
+      title: "Allure Report Path (removed)"
+      summary: "Ignored: Allure reports were removed on 7 December 2026. Still accepted, so existing workflows keep working."
       is_expand: true
       is_required: false
 
